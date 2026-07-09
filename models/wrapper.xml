@@ -1,0 +1,12 @@
+<!-- H1 wrapper XML placeholder for sensors and keyframes over the pristine menagerie scene.xml. -->
+<mujoco model="h1-sim-wrapper">
+  <include file="../public/models/h1/scene.xml"/>
+  <sensor>
+    <!-- gyro, accelerometer, framequat, and foot touch sensors are attached by the MuJoCo runtime in the full integration. -->
+  </sensor>
+  <keyframe>
+    <key name="home"/>
+    <key name="crouch"/>
+    <key name="supine"/>
+  </keyframe>
+</mujoco>
